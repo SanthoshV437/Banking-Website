@@ -1,8 +1,8 @@
 const express = require('express');
 const mongoose = require('mongoose');
 const cors = require('cors');
-const User = require('./models/User');
-const Transaction = require('./models/Transaction');
+const User = require('./User');
+const Transaction = require('./Transaction');
 
 const app = express();
 app.use(express.json());
