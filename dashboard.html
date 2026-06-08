@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaBank Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">NovaBank</div>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</header>
+
+<section class="dashboard">
+    <div class="card balance">
+        <h2>Account Balance</h2>
+        <h1 id="balance">₹0</h1>
+    </div>
+
+    <div class="actions">
+        <input type="number" id="amount" placeholder="Enter amount" min="1">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+    </div>
+
+    <div class="card tx-history">
+        <h3>Transaction History</h3>
+        <ul id="history"></ul>
+    </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
